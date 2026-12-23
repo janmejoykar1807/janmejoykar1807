@@ -187,8 +187,8 @@ Power BI · Tableau · DAX · QlikView
 <tr>
 <td colspan="2">
 
-**[🖼️ Gallery for Android](https://github.com/janmejoykar1807/android-gallery)**
-<br/>Private, on-device photo and video gallery with a photo editor (crop, filters, drawing, text) and a video editor (trim, speed, effects).
+**[🖼️ Gallery](https://github.com/janmejoykar1807/android-gallery)**
+<br/>Private, on-device photo and video gallery for Android with a photo editor (crop, filters, drawing, text) and a video editor (trim, speed, effects).
 <br/><sub>Kotlin · Jetpack Compose · Media3 · Material 3</sub>
 
 </td>
